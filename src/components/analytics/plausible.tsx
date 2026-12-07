@@ -20,7 +20,9 @@ export function Plausible({
         id="plausible-init"
         async
         dangerouslySetInnerHTML={{
-          __html: `window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};`,
+          // The site-specific pa-*.js script only starts tracking once
+          // plausible.init() is called (Plausible's current snippet).
+          __html: `window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init();`,
         }}
       />
       <script

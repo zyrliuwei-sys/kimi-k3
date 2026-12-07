@@ -120,7 +120,7 @@ export default defineConfig({
               // 'unsafe-eval' covers React Query devtools in dev (prod tree-
               // shakes them out, so these are mostly inert there).
               // Cloudflare Turnstile: api.js widget (sign-up/sign-in bot check).
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://js.stripe.com https://www.youtube.com https://www.youtube-nocookie.com https://www.googletagmanager.com https://accounts.google.com https://static.cloudflareinsights.com https://challenges.cloudflare.com",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://js.stripe.com https://www.youtube.com https://www.youtube-nocookie.com https://www.googletagmanager.com https://accounts.google.com https://static.cloudflareinsights.com https://challenges.cloudflare.com https://stats.cadcraft.org https://www.clarity.ms https://*.clarity.ms",
               // Media: blob: URLs are needed for the playground's local
               // attachment previews (object URLs for images/videos while the
               // upload is in flight). https://*.evolink.ai covers the
@@ -158,7 +158,7 @@ export default defineConfig({
               // (google-analytics.com + google.com /g/collect). The wildcard
               // covers unknown AI providers you might enable later; tighten
               // once you've finalized the list.
-              "connect-src 'self' https://api.stripe.com https://api.evolink.ai https://api.openai.com https://*.amazonaws.com https://*.r2.cloudflarestorage.com https://*.r2.dev https://api.resend.com https://api.replicate.com https://generativelanguage.googleapis.com https://api.fal.ai https://api.kie.ai https://www.google-analytics.com https://www.google.com https://accounts.google.com https://challenges.cloudflare.com",
+              "connect-src 'self' https://api.stripe.com https://api.evolink.ai https://api.openai.com https://*.amazonaws.com https://*.r2.cloudflarestorage.com https://*.r2.dev https://api.resend.com https://api.replicate.com https://generativelanguage.googleapis.com https://api.fal.ai https://api.kie.ai https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://accounts.google.com https://challenges.cloudflare.com https://stats.cadcraft.org https://*.clarity.ms https://c.bing.com",
               // Stripe Elements / checkout iframes, YouTube embeds, and the
               // Cloudflare Turnstile challenge iframe (challenges.cloudflare.com).
               // Add more hosts here if you embed other video providers.
